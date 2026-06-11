@@ -1,6 +1,6 @@
-// Package template provides convenience functions for generating files from
+// Package templates provides convenience functions for generating files from
 // templates.
-package template
+package templates
 
 import (
 	"bytes"

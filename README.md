@@ -4,7 +4,7 @@ If you use `go generate` to generate files from Go templates, this package is
 for you.
 
 
-`template.Generate` evaluates all `.tmpl` files in the given directory and writes the
+`templates.Generate` evaluates all `.tmpl` files in the given directory and writes the
 output to files with the `.tmpl` suffix removed.
 
 All files with `.go` suffix will additionally be formatted with go/format.
@@ -60,11 +60,11 @@ import (
 	"log"
 	"time"
 
-	"github.com/5nord/template"
+	"github.com/5nord/templates"
 )
 
 func main() {
-	if err := template.Generate(".", map[string]any{
+	if err := templates.Generate(".", map[string]any{
 		"now": func() string {
 			return time.Now().Format(time.DateTime)
 		},
